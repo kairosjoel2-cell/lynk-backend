@@ -497,7 +497,7 @@ body {
 }
 
 .modal {
-  background: #fff;
+  background: var(--surface);
   border-radius: 20px 20px 0 0;
   padding: 12px 22px 24px;
   width: 100%;
@@ -521,7 +521,7 @@ body {
   width: 36px;
   height: 4px;
   border-radius: 2px;
-  background: #d1d1d6;
+  background: var(--handle);
   margin: 4px auto 18px;
 }
 
@@ -555,7 +555,7 @@ body {
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: #fff;
+  background: var(--surface);
   display: flex;
   align-items: center;
   justify-content: center;
