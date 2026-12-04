@@ -637,3 +637,232 @@ body {
     transform: rotate(360deg);
   }
 }
+
+
+/* LynkChat reference-screen layout */
+.app {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100svh;
+  justify-content: flex-start;
+  padding: clamp(104px, 14.5vh, 170px) 18px 34px;
+  animation: none;
+}
+
+.header {
+  width: 100%;
+  gap: 0;
+  margin-bottom: clamp(46px, 7vh, 72px);
+}
+
+.header > .logo {
+  width: 122px;
+  height: 122px;
+  margin-bottom: 8px;
+}
+
+.app-name {
+  font-size: 42px;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  font-weight: 750;
+}
+
+.tagline {
+  margin-top: 14px;
+  font-size: 18px;
+  letter-spacing: .1px;
+  color: #777982;
+}
+
+.form {
+  gap: 20px;
+}
+
+.tabs {
+  background: transparent;
+  border-radius: 0;
+  border-bottom: 1px solid #e5e5ea;
+  padding: 0;
+  gap: 0;
+  margin-bottom: 4px;
+}
+
+.tab {
+  position: relative;
+  padding: 0 0 16px;
+  min-height: 48px;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #737782;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.tab.active {
+  color: var(--blue-dark);
+  background: transparent;
+  box-shadow: none;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  height: 3px;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  border-radius: 3px 3px 0 0;
+  background: var(--blue);
+}
+
+.input-group {
+  height: 64px;
+  border-radius: 32px;
+  border-color: #e6e6eb;
+  background: var(--surface);
+}
+
+.country {
+  padding: 0 16px;
+  gap: 8px;
+  border-right-color: #e6e6eb;
+}
+
+.flag {
+  font-size: 21px;
+}
+
+.country-code,
+.phone-input {
+  font-size: 16px;
+}
+
+.phone-input {
+  padding: 0 16px;
+}
+
+.phone-input::placeholder {
+  color: #9699a3;
+  opacity: 1;
+}
+
+.chevron {
+  border-left-width: 4px;
+  border-right-width: 4px;
+  border-top-width: 5px;
+}
+
+.continue-btn {
+  height: 58px;
+  border-radius: 32px;
+  font-size: 17px;
+  font-weight: 650;
+  background: #079bea;
+}
+
+.continue-btn:hover:not(:disabled) {
+  background: #078bd4;
+}
+
+.home-indicator {
+  display: none;
+}
+
+/* Keep the existing theme switch available without disturbing the reference layout. */
+.theme-toggle {
+  top: -58px;
+  right: 0;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  background: transparent;
+  color: var(--gray);
+}
+
+.theme-toggle:hover {
+  background: var(--surface-muted);
+}
+
+.modal {
+  border-radius: 28px 28px 0 0;
+  padding: 12px 22px 30px;
+  max-width: 460px;
+}
+
+.modal-handle {
+  width: 56px;
+  height: 5px;
+  border-radius: 99px;
+  margin: 5px auto 32px;
+}
+
+.modal-icon {
+  width: 94px;
+  height: 94px;
+  margin-bottom: 20px;
+}
+
+.modal-icon-circle {
+  width: 94px;
+  height: 94px;
+}
+
+.modal-icon-circle .logo {
+  width: 70px;
+  height: 70px;
+}
+
+.modal-shield {
+  width: 36px;
+  height: 36px;
+  right: -2px;
+  bottom: -1px;
+}
+
+.modal-shield svg {
+  width: 22px;
+  height: 22px;
+}
+
+.modal-title {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.modal-text {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.modal-value {
+  font-size: 18px;
+  margin-bottom: 28px;
+}
+
+.modal-btn {
+  height: 58px;
+  border-radius: 32px;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+@media (max-height: 700px) {
+  .app {
+    padding-top: 58px;
+  }
+  .header {
+    margin-bottom: 34px;
+  }
+  .header > .logo {
+    width: 94px;
+    height: 94px;
+  }
+  .app-name {
+    font-size: 36px;
+  }
+  .tagline {
+    margin-top: 8px;
+  }
+}
